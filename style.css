@@ -1,0 +1,77 @@
+
+body{
+  background:#000;
+  color:#fff;
+  font-family:Arial;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.page{text-align:center;}
+.title{font-size:32px;margin-bottom:8px;}
+.subtitle{opacity:.8;margin-bottom:20px;}
+
+.envelope-button{
+  width:200px;height:120px;border:none;cursor:pointer;
+  background:#ff2f8b;border-radius:14px;position:relative;
+  color:#fff;font-weight:bold;font-size:18px;
+}
+
+.overlay{
+  position:fixed;inset:0;display:flex;justify-content:center;align-items:center;
+}
+.hidden{display:none;}
+.overlay-bg{
+  position:absolute;inset:0;background:rgba(0,0,0,.8);
+}
+
+.fireworks-layer .firework{
+  position:absolute;width:6px;height:6px;border-radius:50%;
+  background:#fff;animation:boom 2s infinite;
+}
+.firework.f1{top:10%;left:20%;}
+.firework.f2{top:30%;right:20%;}
+.firework.f3{bottom:20%;left:30%;}
+.firework.f4{bottom:10%;right:30%;}
+
+@keyframes boom{
+  0%{transform:scale(0);opacity:0;}
+  40%{transform:scale(1);opacity:1;}
+  100%{transform:scale(1.4);opacity:0;}
+}
+
+.dog-card{
+  position:relative;background:#1a0b26;padding:20px;border-radius:20px;
+  width:320px;text-align:center;z-index:10;
+  box-shadow:0 0 30px #ff2f8b;
+}
+
+.dog-img{
+  width:260px;border-radius:16px;
+}
+
+.nose-hotspot{
+  position:absolute;left:50%;top:62%;transform:translate(-50%,-50%);
+  width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.05);
+  border:2px solid rgba(255,255,255,.2);cursor:pointer;
+}
+
+.arrow-nose{
+  position:absolute;
+  width:90px;
+  left:52%;
+  top:20%;
+  transform:translateX(-50%) rotate(35deg);
+  filter:drop-shadow(0 0 8px #fff);
+}
+
+.dog-text{
+  margin-top:14px;background:#00000080;padding:12px;border-radius:12px;
+  min-height:40px;line-height:1.4;
+}
+
+.close-btn{
+  margin-top:12px;padding:6px 18px;border:none;border-radius:20px;
+  background:#ff2f8b;color:#fff;font-weight:bold;cursor:pointer;
+}
